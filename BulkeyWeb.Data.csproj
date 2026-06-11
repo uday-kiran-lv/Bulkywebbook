@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BulkuWebBooks",
+    "\\BulkuWebBooks\\Areas",
+    "\\BulkuWebBooks\\Areas\\Customer",
+    "\\BulkuWebBooks\\Areas\\Customer\\Controllers",
+    "\\BulkuWebBooks\\Areas\\Customer\\Views",
+    "\\BulkuWebBooks\\Areas\\Identity",
+    "\\BulkuWebBooks\\Areas\\Identity\\Pages",
+    "\\BulkuWebBooks\\Areas\\Identity\\Pages\\Account",
+    "\\BulkuWebBooks\\Areas\\Identity\\Pages\\Account\\Manage"
+  ],
+  "PreviewInSolutionExplorer": false
+}
